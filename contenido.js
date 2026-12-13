@@ -1222,6 +1222,51 @@ window.PORTFOLIO_DATA={
       ]
     },
     {
+      "id": "recognition-telefonica-fepi",
+      "kind": "recognition",
+      "org": "Telefónica Town · Playoffnations",
+      "titleEs": "Plata y bronce en FePI",
+      "titleEn": "Silver and bronze at FePI",
+      "period": "2024",
+      "icon": "TT",
+      "descriptionEs": "El proyecto de Playoffnations para Telefónica recibió plata en Advergaming y bronce en Gaming / E-Sports en el FePI 2024. Reconocimientos del proyecto y su equipo.",
+      "descriptionEn": "The Playoffnations project for Telefónica received silver in Advergaming and bronze in Gaming / E-Sports at FePI 2024. Recognition for the project and its team.",
+      "projects": [
+        "telefonica-town"
+      ],
+      "source": "https://www.circulocreativo.org/more-news/2024/10/29/el-fepi-2024-la-era-digital-cerr-con-la-entrega-de-los-inodoro-pereyra"
+    },
+    {
+      "id": "recognition-krave-best",
+      "kind": "recognition",
+      "org": "La Mansión Krave · Playoffnations",
+      "titleEs": "Plata en Best!N Food",
+      "titleEn": "Silver at Best!N Food",
+      "period": "2025",
+      "icon": "MK",
+      "descriptionEs": "El proyecto de Playoffnations para Krave recibió plata en Digital Innovation en Best!N Food 2025. Reconocimiento del proyecto y su equipo.",
+      "descriptionEn": "The Playoffnations project for Krave received silver in Digital Innovation at Best!N Food 2025. Recognition for the project and its team.",
+      "projects": [
+        "mansion-krave"
+      ],
+      "source": "https://bestawards.marketing/wp-content/uploads/2025/03/Palmares-BestN-Food-2025-1.pdf"
+    },
+    {
+      "id": "recognition-hyperx-inspirational",
+      "kind": "recognition",
+      "org": "HyperX High Performance Center · Playoffnations",
+      "titleEs": "Bronce en los Premios Inspirational",
+      "titleEn": "Bronze at the Inspirational Awards",
+      "period": "2026",
+      "icon": "HX",
+      "descriptionEs": "El proyecto de Playoffnations para HyperX recibió bronce en Gaming, Esports & Entretenimiento en los Premios Inspirational 2026 de IAB Spain. Reconocimiento del proyecto y su equipo.",
+      "descriptionEn": "The Playoffnations project for HyperX received bronze in Gaming, Esports & Entertainment at the 2026 IAB Spain Inspirational Awards. Recognition for the project and its team.",
+      "projects": [
+        "hyperx-high-performance-center"
+      ],
+      "source": "https://playoffnations.com/blog/entrada/premios-inspirational-2026-hyperx/"
+    },
+    {
       "id": "recognition-time",
       "kind": "recognition",
       "org": "Time (L)over · equipo",
