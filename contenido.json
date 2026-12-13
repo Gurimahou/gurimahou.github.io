@@ -186,8 +186,8 @@
       "year": "2024",
       "cover": "",
       "featured": false,
-      "descriptionEs": "Experiencia interactiva en Roblox creada para el centenario de Telefónica. El proyecto de Playoffnations obtuvo plata en Advergaming y bronce en Gaming / E-Sports en FePI 2024.",
-      "descriptionEn": "An interactive Roblox experience created for Telefónica’s centenary. The Playoffnations project received silver in Advergaming and bronze in Gaming / E-Sports at FePI 2024.",
+      "descriptionEs": "Experiencia interactiva en Roblox creada para el centenario de Telefónica.",
+      "descriptionEn": "An interactive Roblox experience created for Telefónica’s centenary.",
       "tags": [
         "3D",
         "Roblox",
@@ -197,7 +197,54 @@
       "video": "",
       "contributionEs": "Como parte del equipo de Playoffnations, mi trabajo en experiencias interactivas ha incluido estética y guía artística, concept art, modelado de props y montaje de entornos mediante la colocación de piezas y componentes. Según el proyecto, he utilizado Maya, Blender, Photoshop y Substance Painter, con entornos en Roblox o UEFN. Las tareas concretas de esta ficha están pendientes de revisión.",
       "contributionEn": "As part of the Playoffnations team, my work on interactive experiences has included visual direction, concept art, prop modelling and environment assembly by placing assets and components. Depending on the project, I have used Maya, Blender, Photoshop and Substance Painter, with environments in Roblox or UEFN. My specific contributions to this project are pending review.",
-      "source": "https://playoffnations.com/blog/entrada/telefonica-town-100-anos/"
+      "source": "https://playoffnations.com/blog/entrada/telefonica-town-100-anos/",
+      "awardsEs": "FePI 2024 · Plata en Advergaming y bronce en Gaming / E-Sports. Reconocimientos del proyecto de Playoffnations.",
+      "awardsEn": "FePI 2024 · Silver in Advergaming and bronze in Gaming / E-Sports. Recognition for the Playoffnations project.",
+      "awardsSource": "https://www.circulocreativo.org/more-news/2024/10/29/el-fepi-2024-la-era-digital-cerr-con-la-entrega-de-los-inodoro-pereyra",
+      "blocks": [
+        {
+          "type": "text",
+          "es": "Experiencia interactiva en Roblox creada para el centenario de Telefónica.",
+          "en": "An interactive Roblox experience created for Telefónica’s centenary."
+        },
+        {
+          "type": "heading",
+          "es": "MI PARTICIPACIÓN",
+          "en": "MY CONTRIBUTION"
+        },
+        {
+          "type": "text",
+          "es": "Como parte del equipo de Playoffnations, mi trabajo en experiencias interactivas ha incluido estética y guía artística, concept art, modelado de props y montaje de entornos mediante la colocación de piezas y componentes. Según el proyecto, he utilizado Maya, Blender, Photoshop y Substance Painter, con entornos en Roblox o UEFN. Las tareas concretas de esta ficha están pendientes de revisión.",
+          "en": "As part of the Playoffnations team, my work on interactive experiences has included visual direction, concept art, prop modelling and environment assembly by placing assets and components. Depending on the project, I have used Maya, Blender, Photoshop and Substance Painter, with environments in Roblox or UEFN. My specific contributions to this project are pending review."
+        },
+        {
+          "type": "heading",
+          "es": "PREMIOS Y RECONOCIMIENTOS",
+          "en": "AWARDS AND RECOGNITION"
+        },
+        {
+          "type": "text",
+          "es": "FePI 2024 · Plata en Advergaming y bronce en Gaming / E-Sports. Reconocimientos del proyecto de Playoffnations.",
+          "en": "FePI 2024 · Silver in Advergaming and bronze in Gaming / E-Sports. Recognition for the Playoffnations project."
+        },
+        {
+          "type": "link",
+          "es": "VER FUENTE DEL PREMIO",
+          "en": "VIEW AWARD SOURCE",
+          "url": "https://www.circulocreativo.org/more-news/2024/10/29/el-fepi-2024-la-era-digital-cerr-con-la-entrega-de-los-inodoro-pereyra"
+        },
+        {
+          "type": "heading",
+          "es": "FUENTE DEL PROYECTO",
+          "en": "PROJECT SOURCE"
+        },
+        {
+          "type": "link",
+          "es": "VER FUENTE DEL PROYECTO",
+          "en": "VIEW PROJECT SOURCE",
+          "url": "https://playoffnations.com/blog/entrada/telefonica-town-100-anos/"
+        }
+      ]
     },
     {
       "id": "mansion-krave",
@@ -206,8 +253,8 @@
       "year": "2024",
       "cover": "",
       "featured": false,
-      "descriptionEs": "Experiencia en Fortnite con minijuegos y actualizaciones temáticas para Krave. El proyecto de Playoffnations obtuvo plata en Digital Innovation en Best!N Food 2025.",
-      "descriptionEn": "A Fortnite experience with minigames and themed updates for Krave. The Playoffnations project received silver in Digital Innovation at Best!N Food 2025.",
+      "descriptionEs": "Experiencia en Fortnite con minijuegos y actualizaciones temáticas para Krave.",
+      "descriptionEn": "A Fortnite experience with minigames and themed updates for Krave.",
       "tags": [
         "3D",
         "Fortnite",
@@ -217,7 +264,54 @@
       "video": "",
       "contributionEs": "Como parte del equipo de Playoffnations, mi trabajo en experiencias interactivas ha incluido estética y guía artística, concept art, modelado de props y montaje de entornos mediante la colocación de piezas y componentes. Según el proyecto, he utilizado Maya, Blender, Photoshop y Substance Painter, con entornos en Roblox o UEFN. Las tareas concretas de esta ficha están pendientes de revisión.",
       "contributionEn": "As part of the Playoffnations team, my work on interactive experiences has included visual direction, concept art, prop modelling and environment assembly by placing assets and components. Depending on the project, I have used Maya, Blender, Photoshop and Substance Painter, with environments in Roblox or UEFN. My specific contributions to this project are pending review.",
-      "source": "https://playoffnations.com/blog/entrada/mansion-krave-proyecto/"
+      "source": "https://playoffnations.com/blog/entrada/mansion-krave-proyecto/",
+      "awardsEs": "Best!N Food 2025 · Plata en Digital Innovation. Reconocimiento del proyecto de Playoffnations.",
+      "awardsEn": "Best!N Food 2025 · Silver in Digital Innovation. Recognition for the Playoffnations project.",
+      "awardsSource": "https://bestawards.marketing/wp-content/uploads/2025/03/Palmares-BestN-Food-2025-1.pdf",
+      "blocks": [
+        {
+          "type": "text",
+          "es": "Experiencia en Fortnite con minijuegos y actualizaciones temáticas para Krave.",
+          "en": "A Fortnite experience with minigames and themed updates for Krave."
+        },
+        {
+          "type": "heading",
+          "es": "MI PARTICIPACIÓN",
+          "en": "MY CONTRIBUTION"
+        },
+        {
+          "type": "text",
+          "es": "Como parte del equipo de Playoffnations, mi trabajo en experiencias interactivas ha incluido estética y guía artística, concept art, modelado de props y montaje de entornos mediante la colocación de piezas y componentes. Según el proyecto, he utilizado Maya, Blender, Photoshop y Substance Painter, con entornos en Roblox o UEFN. Las tareas concretas de esta ficha están pendientes de revisión.",
+          "en": "As part of the Playoffnations team, my work on interactive experiences has included visual direction, concept art, prop modelling and environment assembly by placing assets and components. Depending on the project, I have used Maya, Blender, Photoshop and Substance Painter, with environments in Roblox or UEFN. My specific contributions to this project are pending review."
+        },
+        {
+          "type": "heading",
+          "es": "PREMIOS Y RECONOCIMIENTOS",
+          "en": "AWARDS AND RECOGNITION"
+        },
+        {
+          "type": "text",
+          "es": "Best!N Food 2025 · Plata en Digital Innovation. Reconocimiento del proyecto de Playoffnations.",
+          "en": "Best!N Food 2025 · Silver in Digital Innovation. Recognition for the Playoffnations project."
+        },
+        {
+          "type": "link",
+          "es": "VER FUENTE DEL PREMIO",
+          "en": "VIEW AWARD SOURCE",
+          "url": "https://bestawards.marketing/wp-content/uploads/2025/03/Palmares-BestN-Food-2025-1.pdf"
+        },
+        {
+          "type": "heading",
+          "es": "FUENTE DEL PROYECTO",
+          "en": "PROJECT SOURCE"
+        },
+        {
+          "type": "link",
+          "es": "VER FUENTE DEL PROYECTO",
+          "en": "VIEW PROJECT SOURCE",
+          "url": "https://playoffnations.com/blog/entrada/mansion-krave-proyecto/"
+        }
+      ]
     },
     {
       "id": "hyperx-high-performance-center",
@@ -226,8 +320,8 @@
       "year": "",
       "cover": "",
       "featured": false,
-      "descriptionEs": "Experiencia de HyperX en Fortnite desarrollada por Playoffnations. El proyecto obtuvo bronce en Gaming, Esports & Entretenimiento en los Premios Inspirational 2026 de IAB Spain.",
-      "descriptionEn": "A HyperX experience in Fortnite developed by Playoffnations. The project received bronze in Gaming, Esports & Entertainment at the 2026 IAB Spain Inspirational Awards.",
+      "descriptionEs": "Experiencia de HyperX en Fortnite desarrollada por Playoffnations.",
+      "descriptionEn": "A HyperX experience in Fortnite developed by Playoffnations.",
       "tags": [
         "3D",
         "Fortnite",
@@ -237,7 +331,54 @@
       "video": "",
       "contributionEs": "Mi participación concreta en este proyecto está pendiente de documentar.",
       "contributionEn": "My specific contribution to this project is pending documentation.",
-      "source": "https://playoffnations.com/blog/entrada/premios-inspirational-2026-hyperx/"
+      "source": "https://playoffnations.com/blog/entrada/premios-inspirational-2026-hyperx/",
+      "awardsEs": "Premios Inspirational 2026 · Bronce en Gaming, Esports & Entretenimiento. Reconocimiento del proyecto de Playoffnations.",
+      "awardsEn": "Inspirational Awards 2026 · Bronze in Gaming, Esports & Entertainment. Recognition for the Playoffnations project.",
+      "awardsSource": "https://playoffnations.com/blog/entrada/premios-inspirational-2026-hyperx/",
+      "blocks": [
+        {
+          "type": "text",
+          "es": "Experiencia de HyperX en Fortnite desarrollada por Playoffnations.",
+          "en": "A HyperX experience in Fortnite developed by Playoffnations."
+        },
+        {
+          "type": "heading",
+          "es": "MI PARTICIPACIÓN",
+          "en": "MY CONTRIBUTION"
+        },
+        {
+          "type": "text",
+          "es": "Mi participación concreta en este proyecto está pendiente de documentar.",
+          "en": "My specific contribution to this project is pending documentation."
+        },
+        {
+          "type": "heading",
+          "es": "PREMIOS Y RECONOCIMIENTOS",
+          "en": "AWARDS AND RECOGNITION"
+        },
+        {
+          "type": "text",
+          "es": "Premios Inspirational 2026 · Bronce en Gaming, Esports & Entretenimiento. Reconocimiento del proyecto de Playoffnations.",
+          "en": "Inspirational Awards 2026 · Bronze in Gaming, Esports & Entertainment. Recognition for the Playoffnations project."
+        },
+        {
+          "type": "link",
+          "es": "VER FUENTE DEL PREMIO",
+          "en": "VIEW AWARD SOURCE",
+          "url": "https://playoffnations.com/blog/entrada/premios-inspirational-2026-hyperx/"
+        },
+        {
+          "type": "heading",
+          "es": "FUENTE DEL PROYECTO",
+          "en": "PROJECT SOURCE"
+        },
+        {
+          "type": "link",
+          "es": "VER FUENTE DEL PROYECTO",
+          "en": "VIEW PROJECT SOURCE",
+          "url": "https://playoffnations.com/blog/entrada/premios-inspirational-2026-hyperx/"
+        }
+      ]
     },
     {
       "id": "american-crew",
@@ -1088,8 +1229,8 @@
       "titleEn": "Awards and festival screenings",
       "period": "2021 — 2023",
       "icon": "TL",
-      "descriptionEs": "Reconocimientos del cortometraje y su equipo: Best Romance en Animafantasia 2021; mención especial en Chaniartoon 2021, según información de Raúl; y Premio de Distribución Internacional Digital 104 en Las Palmas 2022. También participó en festivales y proyecciones internacionales.",
-      "descriptionEn": "Recognition for the short film and its team: Best Romance at Animafantasia 2021; a special mention at Chaniartoon 2021, according to Raúl; and the Digital 104 International Distribution Award at Las Palmas 2022. The film also appeared at international festivals and screenings.",
+      "descriptionEs": "Reconocimientos del cortometraje y su equipo:\n• 2021 · Animafantasia — Best Romance, animación 3D.\n• 2021 · Chaniartoon — Mención especial, según Raúl, integrante del equipo.\n• 2022 · Festival de Cine de Las Palmas de Gran Canaria — Premio de Distribución Internacional Digital 104, Canarias Cinema.\n\nSelecciones y proyecciones:\n• 2021 · ANIMART (concurso); Navarra (selección oficial, Student Films); Zaporizhzhia (concurso de animación internacional); Santurzine (proyección, según Raúl).\n• 2022 · Las Palmas de Gran Canaria (Canarias Cinema, concurso); Monterrey (Cine para Chiquitos, estreno en Nuevo León); Choreoscope (programación); Student Cuts (catálogo).\n• 2023 · Las Palmas de Gran Canaria (proyección especial del décimo aniversario de Digital 104).",
+      "descriptionEn": "Recognition for the short film and its team:\n• 2021 · Animafantasia — Best Romance, 3D animation.\n• 2021 · Chaniartoon — Special mention, according to Raúl, a team member.\n• 2022 · Las Palmas de Gran Canaria International Film Festival — Digital 104 International Distribution Award, Canarias Cinema.\n\nSelections and screenings:\n• 2021 · ANIMART (competition); Navarra (official selection, Student Films); Zaporizhzhia (international animation competition); Santurzine (screening, according to Raúl).\n• 2022 · Las Palmas de Gran Canaria (Canarias Cinema, competition); Monterrey (Cine para Chiquitos, Nuevo León premiere); Choreoscope (programme); Student Cuts (catalogue).\n• 2023 · Las Palmas de Gran Canaria (Digital 104 tenth anniversary special screening).",
       "projects": [
         "time-lover"
       ],
