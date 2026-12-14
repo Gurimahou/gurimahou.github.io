@@ -97,7 +97,7 @@
       "category": "environment character lighting",
       "year": "2021",
       "cover": "https://cdnb.artstation.com/p/assets/images/images/034/937/223/large/raul-hernandez-ake-chilling-room-0000.jpg?1613649659",
-      "featured": false,
+      "featured": true,
       "builtin": true,
       "page": "akes-chilling-room.html",
       "tags": [
@@ -106,7 +106,35 @@
         "Character"
       ],
       "descriptionEs": "Realicé este trabajo para el cumpleaños de una amiga. Fue la primera vez que hice un personaje 3D con rigging. ¡Espero que te guste!",
-      "descriptionEn": "I made this work for a friend's birthday. It was the first time I made a 3D character with rigging. I hope you like it!"
+      "descriptionEn": "I made this work for a friend's birthday. It was the first time I made a 3D character with rigging. I hope you like it!",
+      "blocks": [
+        {
+          "type": "text",
+          "es": "Realicé este trabajo para el cumpleaños de una amiga. Fue la primera vez que hice un personaje 3D con rigging. ¡Espero que te guste!",
+          "en": "I made this work for a friend's birthday. It was the first time I made a 3D character with rigging. I hope you like it!"
+        },
+        {
+          "type": "heading",
+          "es": "MODELO 3D INTERACTIVO",
+          "en": "INTERACTIVE 3D MODEL"
+        },
+        {
+          "type": "video",
+          "url": "https://cdn.artstation.com/p/video_sources/000/267/603/ake-chilling-room-2021.mp4"
+        },
+        {
+          "type": "model",
+          "url": "https://sketchfab.com/models/7abd6b496b1f4735b325891cab9cb275/embed"
+        },
+        {
+          "type": "image",
+          "url": "https://cdnb.artstation.com/p/assets/images/images/034/937/223/large/raul-hernandez-ake-chilling-room-0000.jpg?1613649659"
+        },
+        {
+          "type": "video",
+          "url": "https://cdn.artstation.com/p/video_sources/000/181/145/ak-pose.mp4"
+        }
+      ]
     },
     {
       "id": "tunnel-2",
